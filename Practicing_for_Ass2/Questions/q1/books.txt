@@ -1,0 +1,4 @@
+101,Python Basics,Guido Rossum,450
+102,Data Structures,Mark Allen,550
+103,Wrong Price Book,Some Author,abc
+104,Operating Systems,Silberschatz,700
